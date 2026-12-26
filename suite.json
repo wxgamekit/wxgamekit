@@ -3,12 +3,12 @@
     "name": "wxgamekit",
     "display_name": "微游工坊",
     "display_name_en": "WXGameKit",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "homepage": ""
   },
-  "generated_at": "2026-12-26 13:00:08",
-  "skill_count": 24,
+  "generated_at": "2026-12-26 13:06:44",
+  "skill_count": 32,
   "skills": [
     {
       "name": "ai-minigame-for-newbie",
@@ -46,6 +46,13 @@
       "description": "把英语作业、单词表、课文变成可玩的小游戏关卡：读入词表（单词/释义/例句）自动分关、生成选义/拼写/听音/填空/排序题型、做错词本与复习曲线，产出可运行工程或关卡配置。当用户说「英语作业变游戏」「单词表做成游戏」「背单词小游戏」「课文变关卡」时使用。"
     },
     {
+      "name": "game-hud-design",
+      "dir": "game-hud-design",
+      "display_name": "game-hud-design",
+      "license": "MIT",
+      "description": "游戏 HUD 与界面信息设计：信息层级与优先级、可读性（对比、字号、安全区）、状态条与提示节奏、移动端拇指区与命中区、无障碍与低端机降级，输出可交付的 HUD 规范表。当用户说「HUD 怎么设计」「界面信息太多」「玩家看不懂」「血条/小地图/提示怎么放」时使用。不做品牌视觉与插画。"
+    },
+    {
       "name": "game-release-checklist",
       "dir": "game-release-checklist",
       "display_name": "game-release-checklist",
@@ -58,6 +65,13 @@
       "display_name": "game-skills-hub",
       "license": "MIT",
       "description": "游戏与微信小游戏制作的技能总入口与路由表（GAME SKILLS）。当用户说「GAME SKILLS」「小游戏全套技能」「我该用哪个技能」「从想法到上线怎么走」，或提出游戏需求但没说清该走哪条流程时使用：先判主体与目标（能不能上线、发哪个平台、用什么引擎），再指派到具体技能，并说明交付物与门禁。不替代具体技能的执行细节"
+    },
+    {
+      "name": "godot-gdscript-guide",
+      "dir": "godot-gdscript-guide",
+      "display_name": "godot-gdscript-guide",
+      "license": "MIT",
+      "description": "Godot 4 GDScript 实操指南：节点树组织、信号与解耦、状态机写法、资源与场景实例化、物理与输入、以及 GDScript 特有的性能坑。当用户说「Godot」「GDScript」「节点怎么组织」「信号怎么用」「Godot 性能」时使用。不涉及 C# 版 Godot 的 .NET 细节。"
     },
     {
       "name": "minigame-build-and-release",
@@ -116,6 +130,13 @@
       "description": "把「一句玩法想法」拆成 G0~G6 阶段与门禁（立项合规初判、核心循环、内容成型、能力接入、性能适配、备案提审、上线复盘），规定每阶段谁做、产出哪个文件、过门条件。当用户说「制作流程」「SOP」「工序」「阶段门禁」「排期」「交付物清单」「团队怎么配合」时使用。只给流程与模板，执行细节交给对应技能或 wechat-min"
     },
     {
+      "name": "minigame-project-audit",
+      "dir": "minigame-project-audit",
+      "display_name": "minigame-project-audit",
+      "license": "MIT",
+      "description": "给微信小游戏项目做一次可复算的工程体检：配置项、包体与资源、渲染与内存风险、分包与加载、存档与异常兜底、审核前必查项，输出带证据的问题清单与修复优先级，并可跑附带脚本自动扫描。当用户说「项目体检」「代码审查一下小游戏」「上线前扫一遍」「包体为什么这么大」「配置哪里不对」时使用。不做玩法设计与美术评审。"
+    },
+    {
       "name": "minigame-visual-replica",
       "dir": "minigame-visual-replica",
       "display_name": "minigame-visual-replica",
@@ -151,6 +172,13 @@
       "description": "小游戏线上问题分诊决策树：掉帧、黑屏白屏、联机不同步三类现象「先查哪一步」，给出可执行的测量方法与判断阈值，避免乱改代码。当用户说「掉帧」「黑屏」「不同步」「卡顿」「很卡怎么办」「先查什么」时使用。不负责功能 Bug 的业务逻辑修复（那走 minigame-debug-assistant）。"
     },
     {
+      "name": "pixel-art-spec",
+      "dir": "pixel-art-spec",
+      "display_name": "pixel-art-spec",
+      "license": "MIT",
+      "description": "像素美术规格与生产规范：基准分辨率与 PPU、整数缩放、调色板控制、轮廓与抗锯齿、帧动画节奏、图集与导出、以及与小游戏包体的配合。当用户说「像素画规格」「像素素材怎么做」「调色板」「精灵图集」「像素风游戏美术规范」时使用。不替代实际作画。"
+    },
+    {
       "name": "psd-to-engine-ui",
       "dir": "psd-to-engine-ui",
       "display_name": "psd-to-engine-ui",
@@ -170,6 +198,34 @@
       "display_name": "screen-recap-vertical-promo",
       "license": "MIT",
       "description": "把手机录屏或游戏素材剪成竖屏 9:16 小游戏宣传片：定节奏、切片、加速、加字幕与标题、压成可直接投放的 mp4，并出封面图。当用户说「录屏剪成宣传片」「竖屏视频」「游戏宣传片」「剪个 15 秒视频」「视频封面」时使用。不负责从零生成虚构画面（那走视频生成）。"
+    },
+    {
+      "name": "threejs-3d-ui-guide",
+      "dir": "threejs-3d-ui-guide",
+      "display_name": "threejs-3d-ui-guide",
+      "license": "MIT",
+      "description": "3D 场景内的界面实现：CSS2DRenderer/CSS3DRenderer 与 Sprite/Canvas 贴图的选型、HUD 叠层与世界坐标跟随、射线与 DOM 事件的互斥、可读性与遮挡处理、移动端字号与安全区。当用户说「3D 游戏界面」「血条跟着角色」「世界坐标转屏幕」「Three.js UI 怎么做」时使用。"
+    },
+    {
+      "name": "threejs-gameplay-guide",
+      "dir": "threejs-gameplay-guide",
+      "display_name": "threejs-gameplay-guide",
+      "license": "MIT",
+      "description": "Three.js 玩法系统落地：渲染循环与固定步长、输入与射线拾取、碰撞与地面检测、对象池与实例化、关卡数据组织、性能预算与移动端降级。当用户说「Three.js 做游戏」「WebGL 小游戏」「three 性能」「射线拾取」「实例化」时使用。不做美术建模与贴图绘制。"
+    },
+    {
+      "name": "unity-ecs-guide",
+      "dir": "unity-ecs-guide",
+      "display_name": "unity-ecs-guide",
+      "license": "MIT",
+      "description": "Unity DOTS/ECS 实操指南：什么时候才值得上 ECS、Component 与 System 的划分粒度、Baker 与预制体转换、Jobs/Burst 的边界、以及怎么用数据证明性能真的变好了。当用户说「Unity ECS」「DOTS」「上万个实体卡」「Burst」「Job System」时使用。不适用于普"
+    },
+    {
+      "name": "web-game-engine-core",
+      "dir": "web-game-engine-core",
+      "display_name": "web-game-engine-core",
+      "license": "MIT",
+      "description": "手写一个够用的 2D 游戏引擎内核：固定步长主循环、输入抽象、实体与对象池、AABB 碰撞、摄像机、场景栈、资源加载与音频，含可直接用的代码与取舍说明。当用户说「从零写游戏引擎」「游戏主循环怎么写」「对象池」「碰撞检测」「场景切换」时使用。不做美术与关卡内容设计。"
     },
     {
       "name": "wxdevtools-cli",

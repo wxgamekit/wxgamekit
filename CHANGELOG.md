@@ -1,5 +1,15 @@
 # 更新记录
 
+## 1.1.0 — 2026-12-26
+
+新增 8 个原创技能，公开版从 24 个扩到 32 个，全部 MIT：
+
+- 工程体检：`minigame-project-audit`（附零依赖扫描脚本 `scripts/check_minigame.mjs`）
+- 引擎与美术：`web-game-engine-core`、`game-hud-design`、`pixel-art-spec`
+- 其他引擎：`unity-ecs-guide`、`godot-gdscript-guide`、`threejs-gameplay-guide`、`threejs-3d-ui-guide`
+
+这 8 个为独立原创实现（结构、措辞、代码、示例均为自写），与此前本地保留的部分第三方同名技能不构成衍生关系。真人实测脚本已在真实小游戏工程上跑通，能定位包体超限、循环内同步存储、缺全局错误捕获等问题。
+
 ## 1.0.0 — 2026-12-26
 
 首个公开版本。

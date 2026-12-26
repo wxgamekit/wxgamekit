@@ -2,14 +2,16 @@
 
 本套件区分「自建」与「引入」两类技能。公开发布只包含可再分发的部分。
 
-## 公开版（24 个）
+## 公开版（32 个）
 
 | 技能 | 来源 | 许可 |
 | --- | --- | --- |
-| 自建 23 个（game-skills-hub 等） | 本项目原创 | MIT（见 LICENSE） |
+| 自建 31 个（game-skills-hub、minigame-project-audit、web-game-engine-core 等） | 本项目原创 | MIT（见 LICENSE） |
 | `miniprogram-dev-pipeline` | 第三方，原作者「韩水清」，随技能附带 MIT 许可 | MIT（保留原许可与署名） |
 
 `miniprogram-dev-pipeline` 的原始许可文件保留在该技能目录内，未做修改。
+
+1.1.0 新增的 8 个技能（`minigame-project-audit`、`web-game-engine-core`、`game-hud-design`、`pixel-art-spec`、`unity-ecs-guide`、`godot-gdscript-guide`、`threejs-gameplay-guide`、`threejs-3d-ui-guide`）为独立原创实现，未复制任何第三方技能正文，许可归本项目。
 
 ## 未纳入公开版的技能（14 个）
 

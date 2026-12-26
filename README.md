@@ -4,7 +4,7 @@
 
 给 AI 助手装上这套技能，它就知道微信小游戏**先判什么、按什么顺序做、哪一步会卡、怎么留证据**——而不是每次都从头猜。
 
-- 套件名：`wxgamekit`　版本：`1.0.0`　技能数：24
+- 套件名：`wxgamekit`　版本：`1.1.0`　技能数：32
 - 适用对象：独立开发者、一人工作室、用 AI 做小游戏的外行
 - 平台重心：微信小游戏（商城上架、备案、IAA/IAP），兼容小程序页面与 H5 版本
 
@@ -93,6 +93,19 @@ cp -r skills/* ~/.claude/skills/
 | `collection-habit-game-core` | 签到/连击/掉落/保底/成长曲线可运行代码 |
 | `multiplayer-netcode-design` | 异步/状态同步/帧同步选型与弱网降级 |
 | `cloudbase-to-lighthouse` | 云开发→轻量服务器：导数据、code2session+JWT、灰度回滚 |
+
+### 工程体检与引擎（1.1.0 新增，原创重写）
+
+| 技能 | 作用 |
+| --- | --- |
+| `minigame-project-audit` | 小游戏工程体检：配置/包体/渲染风险/异常兜底/审核残留，附零依赖扫描脚本 `check_minigame.mjs` |
+| `web-game-engine-core` | 手写 2D 引擎内核：固定步长循环、输入、对象池、AABB 碰撞、场景栈 |
+| `game-hud-design` | HUD 信息分级、可读性五条、安全区与提示节奏 |
+| `pixel-art-spec` | 像素美术规格：基准分辨率与 PPU、整数缩放、调色板、帧动画、图集 |
+| `unity-ecs-guide` | Unity DOTS/ECS：该不该上、划分粒度、Baker、Burst 边界、性能验证 |
+| `godot-gdscript-guide` | Godot 4：节点组织、信号解耦、状态机、资源、GDScript 性能坑 |
+| `threejs-gameplay-guide` | Three.js 玩法：固定步长、射线拾取、实例化、关卡 JSON、移动端预算 |
+| `threejs-3d-ui-guide` | 3D 场景内 UI：DOM 叠层 vs CSS2D vs Sprite、坐标投影、遮挡、事件互斥 |
 
 ## 一个真实用法
 
